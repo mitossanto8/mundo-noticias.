@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Mundo Notícias — notícias nacionais, internacionais, desporto, tecnologia e economia.">
+<title>Mundo Notícias | Informação em destaque</title>
+<style>
+:root{--ink:#172033;--muted:#64748b;--blue:#123b70;--accent:#e63946;--paper:#f4f6fa;--line:#e5eaf1}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55}
+a{color:inherit;text-decoration:none}.top{background:#0d2442;color:#dbeafe;padding:8px 5%;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{background:#fff;border-bottom:1px solid var(--line);padding:20px 5%;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.brand{font-size:27px;font-weight:800;letter-spacing:-1px;color:var(--blue)}.brand span{color:var(--accent)}
+nav{display:flex;gap:18px;flex-wrap:wrap;font-weight:700;font-size:14px}nav a:hover,.active{color:var(--accent)}
+.search{display:flex;gap:6px}input{padding:10px 12px;border:1px solid var(--line);border-radius:7px;min-width:150px}button{border:0;border-radius:7px;background:var(--blue);color:white;padding:10px 14px;font-weight:700;cursor:pointer}
+main{max-width:1120px;margin:28px auto;padding:0 18px}.ticker{background:var(--accent);color:white;padding:10px 14px;border-radius:8px;font-size:14px;margin-bottom:22px}
+.hero{display:grid;grid-template-columns:1.5fr 1fr;gap:18px}.feature,.side-card,.card,.panel{background:white;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.visual{min-height:230px;background:linear-gradient(135deg,#123b70,#3a86b8 55%,#e7b65c);display:flex;align-items:end;padding:22px;color:white;font-size:14px;font-weight:700}
+.feature .visual{min-height:310px;background:linear-gradient(135deg,#102a43,#1d6996 55%,#e63946)}
+.feature-copy{padding:20px}.tag{display:inline-block;color:var(--accent);font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.6px}
+h1{font-size:30px;line-height:1.15;margin:8px 0}h2{font-size:22px;margin:0 0 14px}h3{font-size:18px;line-height:1.3;margin:7px 0}
+p{color:var(--muted);margin:7px 0}.side{display:grid;gap:18px}.side-card{display:grid;grid-template-columns:120px 1fr;min-height:140px}.side-card .visual{min-height:140px;padding:12px}
+.side-card div:last-child{padding:12px}.section{margin:32px 0}.section-head{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid var(--blue);padding-bottom:9px;margin-bottom:15px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card .visual{min-height:150px}.card-copy{padding:15px}.meta{font-size:12px;color:#8792a4;margin-top:9px}
+.panel{padding:22px;margin-top:30px}.panel p{margin-bottom:0}footer{background:#0d2442;color:#dbeafe;margin-top:40px;padding:28px 5%;text-align:center}footer p{color:#b8c7da;font-size:13px}
+#empty{display:none;background:white;padding:20px;border-radius:8px;color:var(--muted)}
+@media(max-width:760px){header{align-items:flex-start}.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.feature .visual{min-height:220px}nav{gap:12px}.search{width:100%}.search input{flex:1}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.brand{font-size:24px}h1{font-size:25px}.side-card{grid-template-columns:105px 1fr}}
+</style>
+</head>
+<body>
+<div class="top"><span>Informação em destaque, todos os dias</span><span id="date"></span></div>
+<header>
+  <a class="brand" href="#">MUNDO <span>NOTÍCIAS</span></a>
+  <nav aria-label="Navegação principal">
+    <a class="active" href="#inicio">Início</a><a href="#nacional">Nacional</a><a href="#internacional">Internacional</a><a href="#desporto">Desporto</a><a href="#tecnologia">Tecnologia</a><a href="#economia">Economia</a>
+  </nav>
+  <form class="search" id="searchForm"><input id="searchInput" type="search" placeholder="Pesquisar notícias..." aria-label="Pesquisar notícias"><button>Pesquisar</button></form>
+</header>
+<main id="inicio">
+  <div class="ticker"><strong>EM DESTAQUE</strong> &nbsp; Acompanhe aqui as notícias e os temas que marcam a atualidade.</div>
+  <section class="hero" aria-label="Notícias em destaque">
+    <article class="feature searchable">
+      <div class="visual">DESTAQUE • ATUALIDADE</div>
+      <div class="feature-copy"><span class="tag">Nacional</span><h1>Bem-vindo ao Mundo Notícias</h1><p>O seu espaço para acompanhar notícias nacionais e internacionais, desporto, tecnologia e economia.</p><div class="meta">Redação Mundo Notícias • Artigo de apresentação</div></div>
+    </article>
+    <div class="side">
+      <article class="side-card searchable"><div class="visual">MUNDO</div><div><span class="tag">Internacional</span><h3>Atualidade internacional: acompanhe os principais acontecimentos</h3><p>Resumo editorial de exemplo.</p></div></article>
+      <article class="side-card searchable"><div class="visual">DESPORTO</div><div><span class="tag">Desporto</span><h3>Desporto: resultados, clubes e competições</h3><p>Resumo editorial de exemplo.</p></div></article>
+    </div>
+  </section>
+  <section class="section" id="nacional"><div class="section-head"><h2>Notícias nacionais</h2><span class="tag">Moçambique</span></div><div class="grid">
+    <article class="card searchable"><div class="visual">SOCIEDADE</div><div class="card-copy"><span class="tag">Nacional</span><h3>Sociedade e comunidades em foco</h3><p>Espaço reservado para uma notícia nacional. Substitua este texto por informação verificada.</p><div class="meta">Exemplo de conteúdo</div></div></article>
+    <article class="card searchable"><div class="visual">EDUCAÇÃO</div><div class="card-copy"><span class="tag">Nacional</span><h3>Educação e iniciativas locais</h3><p>Publique aqui novidades sobre escolas, formação e projetos comunitários.</p><div class="meta">Exemplo de conteúdo</div></div></article>
+    <article class="card searchable"><div class="visual">COMUNIDADE</div><div class="card-copy"><span class="tag">Nacional</span><h3>O que acontece nas províncias</h3><p>Adicione reportagens e informações úteis para os leitores.</p><div class="meta">Exemplo de conteúdo</div></div></article>
+  </div></section>
+  <section class="section" id="internacional"><div class="section-head"><h2>Internacional</h2><span class="tag">Mundo</span></div><div class="grid">
+    <article class="card searchable"><div class="visual">MUNDO</div><div class="card-copy"><span class="tag">Internacional</span><h3>Notícias e acontecimentos globais</h3><p>Adicione um resumo claro e indique a fonte da informação.</p></div></article>
+    <article class="card searchable"><div class="visual">DIPLOMACIA</div><div class="card-copy"><span class="tag">Internacional</span><h3>Relações entre países</h3><p>Espaço para notícias de diplomacia e cooperação.</p></div></article>
+    <article class="card searchable"><div class="visual">ATUALIDADE</div><div class="card-copy"><span class="tag">Internacional</span><h3>Temas que marcam a atualidade</h3><p>Atualize esta área com artigos recentes e confirmados.</p></div></article>
+  </div></section>
+  <section class="section" id="desporto"><div class="section-head"><h2>Desporto</h2><span class="tag">Futebol e mais</span></div><div class="grid">
+    <article class="card searchable"><div class="visual">FUTEBOL</div><div class="card-copy"><span class="tag">Desporto</span><h3>Futebol: jogos, resultados e análise</h3><p>Publique notícias de clubes, seleções e competições.</p></div></article>
+    <article class="card searchable"><div class="visual">MAMBAS</div><div class="card-copy"><span class="tag">Desporto</span><h3>Desporto moçambicano</h3><p>Destaque atletas e equipas de Moçambique.</p></div></article>
+    <article class="card searchable"><div class="visual">OUTRAS MODALIDADES</div><div class="card-copy"><span class="tag">Desporto</span><h3>Outras modalidades</h3><p>Inclua basquetebol, atletismo e outras modalidades.</p></div></article>
+  </div></section>
+  <section class="section" id="tecnologia"><div class="section-head"><h2>Tecnologia</h2></div><div class="grid">
+    <article class="card searchable"><div class="visual">INOVAÇÃO</div><div class="card-copy"><span class="tag">Tecnologia</span><h3>Inovação e mundo digital</h3><p>Notícias sobre aplicações, internet e inovação.</p></div></article>
+    <article class="card searchable"><div class="visual">MOBILE</div><div class="card-copy"><span class="tag">Tecnologia</span><h3>Telemóveis e serviços digitais</h3><p>Explique novidades tecnológicas aos leitores.</p></div></article>
+    <article class="card searchable"><div class="visual">CIÊNCIA</div><div class="card-copy"><span class="tag">Tecnologia</span><h3>Ciência e descobertas</h3><p>Publique informação confirmada e contextualizada.</p></div></article>
+  </div></section>
+  <section class="section" id="economia"><div class="section-head"><h2>Economia</h2></div><div class="grid">
+    <article class="card searchable"><div class="visual">MERCADOS</div><div class="card-copy"><span class="tag">Economia</span><h3>Economia e mercados</h3><p>Notícias económicas com fontes e datas.</p></div></article>
+    <article class="card searchable"><div class="visual">NEGÓCIOS</div><div class="card-copy"><span class="tag">Economia</span><h3>Empreendedorismo e negócios</h3><p>Histórias de empresas e iniciativas locais.</p></div></article>
+    <article class="card searchable"><div class="visual">FINANÇAS</div><div class="card-copy"><span class="tag">Economia</span><h3>Finanças pessoais</h3><p>Conteúdo informativo, claro e responsável.</p></div></article>
+  </div></section>
+  <div id="empty">Não foram encontradas notícias com esse termo.</div>
+  <section class="panel" id="contactos"><h2>Sobre o Mundo Notícias</h2><p>O Mundo Notícias é um modelo de website informativo. Antes de publicar, substitua os textos de exemplo por notícias originais e verificadas, acrescente autoria e fontes, e atualize os contactos.</p><p><strong>Contacto:</strong> <a href="mailto:contacto@seudominio.com">contacto@seudominio.com</a> (substitua pelo seu endereço).</p></section>
+</main>
+<footer><strong>MUNDO NOTÍCIAS</strong><p>Informação com responsabilidade. © <span id="year"></span> Mundo Notícias.</p></footer>
+<script>
+document.getElementById('date').textContent = new Date().toLocaleDateString('pt-PT',{weekday:'long',year:'numeric',month:'long',day:'numeric'});
+document.getElementById('year').textContent = new Date().getFullYear();
+document.getElementById('searchForm').addEventListener('submit', function(e){
+ e.preventDefault(); const q=document.getElementById('searchInput').value.trim().toLocaleLowerCase('pt');
+ const cards=[...document.querySelectorAll('.searchable')]; let shown=0;
+ cards.forEach(card=>{const match=card.textContent.toLocaleLowerCase('pt').includes(q);card.style.display=(!q||match)?'':'none';if(!q||match)shown++;});
+ document.getElementById('empty').style.display=shown?'none':'block';
+});
+</script>
+</body>
+</html>
